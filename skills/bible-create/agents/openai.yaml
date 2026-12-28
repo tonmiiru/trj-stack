@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bible Create"
+  short_description: "Create the complete living source for a project"
+  default_prompt: "Use $bible-create to create the canonical Bible.md for this project from our discussions, existing artifacts, and current evidence."

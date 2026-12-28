@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bible Edit"
+  short_description: "Keep the project Bible current without losing context"
+  default_prompt: "Use $bible-edit to update the canonical project Bible with our latest decisions and evidence while preserving my edits."
