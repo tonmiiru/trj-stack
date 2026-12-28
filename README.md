@@ -11,7 +11,7 @@ The [coverage guide](skills/bible-create/references/bible-blueprint.md) spans 14
 
 ## Install in Codex
 
-Download or clone this repository. From its root, copy the complete skill folders into the project you want to use them in. Run these commands only if those skill folders do not already exist at the destination.
+Start with the [step-by-step guide](docs/guide.md) for a pinned install, example prompts, and troubleshooting. If you already have a checkout of this repo, copy the complete skill folders into your project. Run these commands only if those skill folders do not already exist at the destination.
 
 ```sh
 TARGET="/path/to/your/project"
@@ -35,6 +35,10 @@ and show me what changed.
 ```
 
 [See a fictional before-and-after](examples/README.md). You can also copy the [blank starter](examples/Bible.template.md) without installing either skill.
+
+## Reuse it
+
+Once your Bible is current, ask your agent to read it before drafting a pitch, writing a product brief, or picking up work in a new session. Tell it which claims may be repeated and what should stay internal.
 
 ## Keep your project data private
 
