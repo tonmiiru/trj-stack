@@ -1,4 +1,4 @@
-# Bible.md Skills: user guide
+# TRJ Stack: Bible.md skills guide
 
 A project Bible is a single working document for the project's context and decisions. It is not a transcript, a pitch deck, or proof that a feature shipped. Treat it as the source for briefs, specs, and decks, and keep detailed evidence linked from it so there is only one copy to maintain.
 
@@ -11,8 +11,8 @@ These are [Agent Skills](https://agentskills.io/specification). Each skill is a 
 Clone the tagged release from a terminal, then copy the two directories into the project that should use them:
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/tonmiiru/bible-md-skills.git
-cd bible-md-skills
+git clone --branch v0.2.0 --depth 1 https://github.com/tonmiiru/trj-stack.git
+cd trj-stack
 TARGET="/path/to/your/project" # Replace with an existing project directory.
 (
   set -e
@@ -28,7 +28,7 @@ TARGET="/path/to/your/project" # Replace with an existing project directory.
 )
 ```
 
-Open a new Codex session in the target project and look for the skills in the skill picker, or invoke them by name. Install just one by copying its complete folder instead. For a user-wide install, copy the folders into `~/.agents/skills/` after checking that the destination doesn't already contain copies. The [Codex skills docs](https://developers.openai.com/api/reference/cli) describe project and user scopes.
+Open a new Codex session in the target project and look for the skills in the skill picker, or invoke them by name. Install just one by copying its complete folder instead. For a user-wide install, copy the folders into `~/.agents/skills/` after checking that the destination doesn't already contain copies. The [Codex skills docs](https://developers.openai.com/codex/skills) describe project and user scopes.
 
 ### Other Agent Skills clients
 

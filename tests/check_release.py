@@ -3,8 +3,9 @@ from pathlib import Path
 import re
 
 root = Path(__file__).resolve().parents[1]
-skills = [root / "skills" / name for name in ("bible-create", "bible-edit")]
-guides = []
+skills = sorted(path for path in (root / "skills").iterdir() if path.is_dir())
+assert skills, "At least one independently installable skill is required"
+assert {"bible-create", "bible-edit"} <= {skill.name for skill in skills}
 for skill in skills:
     path = skill / "SKILL.md"
     _, header, body = path.read_text().split("---", 2)
@@ -12,8 +13,11 @@ for skill in skills:
     assert re.search(r"^description: .{1,1024}$", header, re.M)
     for target in re.findall(r"\]\((references/[^)]+)\)", body):
         assert (skill / target).is_file(), target
-    guide = (skill / "references/bible-blueprint.md").read_bytes()
-    guides.append(guide)
+    assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", skill.name), skill.name
+    assert f"skills/{skill.name}/SKILL.md" in (root / "README.md").read_text(), f"Missing skills index link: {skill.name}"
+guides = [(root / "skills" / name / "references/bible-blueprint.md").read_bytes()
+          for name in ("bible-create", "bible-edit")]
+for guide in guides:
     assert len(re.findall(rb"^## \d+\. ", guide, re.M)) == 14
 assert guides[0] == guides[1], "The bundled guides must match"
 for path in root.rglob("*.md"):

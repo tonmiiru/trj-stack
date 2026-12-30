@@ -1,6 +1,12 @@
-# Bible.md Skills
+# TRJ Stack
 
-Give your coding agent one place to learn what your project is, what you decided, what actually shipped, and what is still unknown.
+A growing collection of open-source Agent Skills for building and managing projects with AI agents. Each skill is independently installable, with a practical workflow and clear verification steps.
+
+## Skills
+
+### Project knowledge
+
+The first two skills help you maintain one canonical project Bible so agents know what your project is, what you decided, what actually shipped, and what is still unknown.
 
 | Skill | Use it to |
 | --- | --- |
@@ -46,7 +52,9 @@ This repository shares the **method**, not anyone's actual project Bible. Before
 
 ## Contributing
 
-Open an issue or PR with a fictional reproduction. If you change the coverage guide, keep the two bundled copies identical so either skill can be installed on its own. Run `python3 tests/check_release.py` before submitting.
+TRJ Stack is designed to grow one skill at a time. [How to add a skill](docs/contributing.md). Open an issue or PR with a fictional reproduction and run `python3 tests/check_release.py` before submitting. Existing skill names remain stable so previous installations and prompts continue to work.
+
+Formerly **Bible.md Skills**. The original Bible Create and Bible Edit workflows remain unchanged.
 
 ## License
 
